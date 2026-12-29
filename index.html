@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麦片海报 · 烘焙与咖啡上新作品集</title>
+<meta name="description" content="一组小店上新海报作品。点选草莓奶油挞、冰抹茶拿铁、法式可颂或原味巴斯克，对照原图、3:4 竖图和 1:1 方图。">
+<meta property="og:title" content="麦片海报 · 烘焙与咖啡上新作品集">
+<meta property="og:description" content="四款单品，八张海报。切换查看原图、方图和竖图。">
+<meta property="og:image" content="https://laonanrenbangbangzhu.github.io/crumb-showcase/works/1-square.webp">
+<meta name="theme-color" content="#fffaf0">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="show.css">
+<script defer src="show.js"></script>
+</head>
+<body>
+<header id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><img src="mark.svg" width="41" height="41" alt="">麦片海报 <em>Crumb Studio</em></a>
+    <nav><a href="#works">看作品</a><a href="#notes">看排版</a><a href="#info">参考报价</a></nav>
+    <button class="share" id="share"><svg viewBox="0 0 24 24"><path d="M14 3h7v7M21 3 10 14M11 5H5q-2 0-2 2v12q0 2 2 2h12q2 0 2-2v-6"/></svg>分享作品集</button>
+  </div>
+</header>
+<main>
+<section class="hero wrap" id="works" aria-label="作品预览">
+  <div class="intro">
+    <div class="eyebrow"><span class="star">✳</span> 小满烘焙 <span class="line"></span> 系列作品 01</div>
+    <h1>烘焙与咖啡<br><span>上新海报<svg viewBox="0 0 380 19" preserveAspectRatio="none"><path d="M3 15Q140 -5 377 8Q162 6 35 18Z"/></svg></span></h1>
+    <p>一张商品照，排出两种画幅。<br>挑一款单品，看看照片变成海报的过程。</p>
+  </div>
+  <div class="gallery">
+    <div class="board">
+      <button class="arrow" id="prev" aria-label="上一款"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
+      <button id="expand" aria-label="放大查看作品"><img id="featured" alt="草莓奶油挞 · 竖版海报" src="works/1-poster.webp" fetchpriority="high"><span><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></button>
+      <button class="arrow" id="next" aria-label="下一款"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
+    </div>
+    <div class="caption" aria-live="polite"><span id="current">01 / 04　草莓奶油挞</span><span id="size">1080 × 1440 px</span></div>
+  </div>
+  <div class="options">
+    <div class="formats" role="group" aria-label="切换画幅">
+      <button aria-pressed="true" data-mode="poster"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/></svg>3:4 竖图</button>
+      <button aria-pressed="false" data-mode="square"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>1:1 方图</button>
+      <button aria-pressed="false" data-mode="photo"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 17 6-6 5 5 3-3 5 5"/><circle cx="16" cy="9" r="1"/></svg>原图</button>
+    </div>
+    <div class="choices" role="group" aria-label="切换单品">
+      <button aria-pressed="true"><img src="works/1-photo.webp" alt="草莓奶油挞"></button>
+      <button aria-pressed="false"><img src="works/2-photo.webp" alt="冰抹茶拿铁"></button>
+      <button aria-pressed="false"><img src="works/3-photo.webp" alt="法式可颂"></button>
+      <button aria-pressed="false"><img src="works/4-photo.webp" alt="原味巴斯克"></button>
+    </div>
+  </div>
+</section>
+<section id="notes">
+  <div class="wrap notes">
+    <div class="compare">
+      <figure><img src="works/3-photo.webp" loading="lazy" alt="可颂示例素材"><figcaption>商品原图</figcaption></figure>
+      <figure><img src="works/3-poster.webp" loading="lazy" alt="可颂竖图"><figcaption>3:4 竖图</figcaption></figure>
+      <figure><img src="works/3-square.webp" loading="lazy" alt="可颂方图"><figcaption>1:1 方图</figcaption></figure>
+    </div>
+    <div>
+      <div class="eyebrow"><span class="star">✳</span> 排版手记</div>
+      <h2>从竖图到方图，<br>给价格留个位置。</h2>
+      <p>以可颂为例。竖版留出更多桌面和面包碎屑，方版收紧上下留白，保留可颂的层次。两张图都把价格放在右上角，和面包的主体错开。</p>
+      <p>这组作品用麦片海报生成。店名、配色和取货信息整组共用，品名、价格与照片逐款匹配。</p>
+    </div>
+  </div>
+</section>
+<section class="wrap info" id="info">
+  <div><div class="eyebrow"><span class="star">✳</span> 制作说明</div><h2>参考报价</h2><p>使用店铺提供的实拍照片和文案。<br>两种方案均含一次集中修改。</p></div>
+  <div class="rates">
+    <div><strong>3 款单品</strong><span>方图或竖图任选一种，共 3 张</span><b>¥39</b></div>
+    <div><strong>6 款单品</strong><span>方图和竖图各一套，共 12 张</span><b>¥99</b></div>
+    <p>有问题请回到分享此页的平台私信我，注明款数、尺寸和期望交付日期。</p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>麦片海报 · Crumb Studio</span><small>小满烘焙为虚构店铺，示例食品照片由 AI 生成。</small><a href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="zoom" aria-label="放大预览"><button aria-label="关闭预览">×</button><img alt=""></dialog>
+<dialog id="linkbox" aria-label="分享链接"><p>长按或选中复制作品集链接</p><input aria-label="作品集链接" readonly><button>关闭</button></dialog>
+<div id="status" role="status" hidden>已复制作品集链接</div>
+</body>
+</html>
